@@ -1,2 +1,1 @@
-你好
-amend test
+B的内容
